@@ -1,0 +1,101 @@
+record_id,study_hours,sleep_hours,screen_time_hrs,physical_mins,social_connection_score,exam_days_left,support_pathway
+1,9.5,4.5,5.0,10,2,7,Sleep & Burnout Recovery Guide
+2,10.0,4.0,4.5,0,1,5,Sleep & Burnout Recovery Guide
+3,8.5,5.0,5.5,15,2,10,Sleep & Burnout Recovery Guide
+4,11.0,4.5,4.0,5,2,3,Sleep & Burnout Recovery Guide
+5,9.0,5.0,6.0,10,1,12,Sleep & Burnout Recovery Guide
+6,10.5,3.5,5.0,0,2,4,Sleep & Burnout Recovery Guide
+7,8.0,4.5,5.5,10,2,8,Sleep & Burnout Recovery Guide
+8,9.5,5.0,4.5,15,1,6,Sleep & Burnout Recovery Guide
+9,10.0,4.5,6.5,5,2,9,Sleep & Burnout Recovery Guide
+10,8.5,4.0,5.0,10,2,14,Sleep & Burnout Recovery Guide
+11,9.0,4.5,5.5,0,1,5,Sleep & Burnout Recovery Guide
+12,11.5,4.0,4.0,10,2,2,Sleep & Burnout Recovery Guide
+13,8.0,5.0,6.0,15,2,11,Sleep & Burnout Recovery Guide
+14,9.5,3.5,5.0,5,1,7,Sleep & Burnout Recovery Guide
+15,10.0,5.0,5.5,10,2,6,Sleep & Burnout Recovery Guide
+16,8.5,4.5,6.0,0,2,9,Sleep & Burnout Recovery Guide
+17,9.0,4.0,4.5,10,1,4,Sleep & Burnout Recovery Guide
+18,10.5,4.5,5.0,15,2,8,Sleep & Burnout Recovery Guide
+19,8.0,4.0,5.5,5,1,10,Sleep & Burnout Recovery Guide
+20,9.5,5.0,6.0,10,2,5,Sleep & Burnout Recovery Guide
+21,10.0,4.5,4.5,0,2,3,Sleep & Burnout Recovery Guide
+22,8.5,5.0,5.0,10,1,12,Sleep & Burnout Recovery Guide
+23,9.0,3.5,6.0,5,2,6,Sleep & Burnout Recovery Guide
+24,11.0,4.0,5.5,10,1,4,Sleep & Burnout Recovery Guide
+25,8.5,4.5,4.5,15,2,9,Sleep & Burnout Recovery Guide
+26,7.5,6.5,3.5,25,3,15,Exam Strategy & Time Management
+27,8.0,6.0,3.0,30,4,10,Exam Strategy & Time Management
+28,7.0,7.0,4.0,20,3,12,Exam Strategy & Time Management
+29,8.5,6.5,3.5,30,4,8,Exam Strategy & Time Management
+30,7.5,6.0,3.0,35,3,14,Exam Strategy & Time Management
+31,8.0,7.0,2.5,25,4,9,Exam Strategy & Time Management
+32,6.5,6.5,3.5,30,3,11,Exam Strategy & Time Management
+33,7.0,6.0,4.0,20,4,7,Exam Strategy & Time Management
+34,8.5,6.0,3.0,25,3,13,Exam Strategy & Time Management
+35,7.5,7.0,3.5,30,4,10,Exam Strategy & Time Management
+36,8.0,6.5,2.5,35,3,6,Exam Strategy & Time Management
+37,7.0,6.5,3.0,25,4,15,Exam Strategy & Time Management
+38,6.5,7.0,3.5,30,3,9,Exam Strategy & Time Management
+39,8.0,6.0,4.0,20,4,12,Exam Strategy & Time Management
+40,7.5,6.5,3.0,30,3,8,Exam Strategy & Time Management
+41,8.5,7.0,3.5,25,4,11,Exam Strategy & Time Management
+42,7.0,6.0,2.5,35,3,14,Exam Strategy & Time Management
+43,7.5,6.5,4.0,20,4,7,Exam Strategy & Time Management
+44,8.0,7.0,3.0,30,3,10,Exam Strategy & Time Management
+45,6.5,6.0,3.5,25,4,13,Exam Strategy & Time Management
+46,7.0,7.0,3.0,30,3,9,Exam Strategy & Time Management
+47,8.5,6.5,2.5,35,4,6,Exam Strategy & Time Management
+48,7.5,6.0,3.5,25,3,11,Exam Strategy & Time Management
+49,8.0,6.5,3.0,30,4,8,Exam Strategy & Time Management
+50,7.0,6.5,4.0,20,3,12,Exam Strategy & Time Management
+51,5.0,6.0,5.0,15,1,25,Peer & Counselor Connection Toolkit
+52,4.5,5.5,6.0,10,1,30,Peer & Counselor Connection Toolkit
+53,5.5,6.5,5.5,15,2,20,Peer & Counselor Connection Toolkit
+54,4.0,5.0,6.5,5,1,35,Peer & Counselor Connection Toolkit
+55,5.0,6.0,5.5,10,1,28,Peer & Counselor Connection Toolkit
+56,4.5,6.5,5.0,15,2,22,Peer & Counselor Connection Toolkit
+57,5.5,5.5,6.0,10,1,40,Peer & Counselor Connection Toolkit
+58,4.0,6.0,6.5,5,1,25,Peer & Counselor Connection Toolkit
+59,5.0,5.5,5.0,15,2,30,Peer & Counselor Connection Toolkit
+60,4.5,6.0,5.5,10,1,32,Peer & Counselor Connection Toolkit
+61,5.5,6.5,6.0,15,1,18,Peer & Counselor Connection Toolkit
+62,4.0,5.5,5.0,10,2,26,Peer & Counselor Connection Toolkit
+63,5.0,6.0,6.5,5,1,35,Peer & Counselor Connection Toolkit
+64,4.5,5.0,5.5,15,1,29,Peer & Counselor Connection Toolkit
+65,5.5,6.0,5.0,10,2,21,Peer & Counselor Connection Toolkit
+66,4.0,6.5,6.0,15,1,38,Peer & Counselor Connection Toolkit
+67,5.0,5.5,5.5,5,1,24,Peer & Counselor Connection Toolkit
+68,4.5,6.0,6.5,10,2,31,Peer & Counselor Connection Toolkit
+69,5.5,5.0,5.0,15,1,27,Peer & Counselor Connection Toolkit
+70,4.0,6.0,5.5,10,1,33,Peer & Counselor Connection Toolkit
+71,5.0,6.5,6.0,15,2,19,Peer & Counselor Connection Toolkit
+72,4.5,5.5,5.0,5,1,28,Peer & Counselor Connection Toolkit
+73,5.5,6.0,5.5,10,1,36,Peer & Counselor Connection Toolkit
+74,4.0,5.0,6.0,15,2,23,Peer & Counselor Connection Toolkit
+75,5.0,6.0,5.0,10,1,30,Peer & Counselor Connection Toolkit
+76,6.0,8.0,2.0,45,5,25,Balanced Wellness Maintenance
+77,5.5,7.5,2.5,50,4,30,Balanced Wellness Maintenance
+78,6.5,8.0,1.5,40,5,22,Balanced Wellness Maintenance
+79,5.0,7.5,2.0,60,5,35,Balanced Wellness Maintenance
+80,6.0,7.5,2.5,45,4,28,Balanced Wellness Maintenance
+81,5.5,8.0,2.0,50,5,20,Balanced Wellness Maintenance
+82,6.5,7.5,1.5,40,4,32,Balanced Wellness Maintenance
+83,5.0,8.0,2.5,55,5,26,Balanced Wellness Maintenance
+84,6.0,7.5,2.0,45,5,24,Balanced Wellness Maintenance
+85,5.5,7.5,1.5,50,4,38,Balanced Wellness Maintenance
+86,6.5,8.0,2.5,40,5,21,Balanced Wellness Maintenance
+87,5.0,7.5,2.0,60,4,29,Balanced Wellness Maintenance
+88,6.0,8.0,1.5,45,5,34,Balanced Wellness Maintenance
+89,5.5,7.5,2.0,50,5,27,Balanced Wellness Maintenance
+90,6.5,7.5,2.5,40,4,23,Balanced Wellness Maintenance
+91,5.0,8.0,1.5,55,5,31,Balanced Wellness Maintenance
+92,6.0,7.5,2.0,45,4,25,Balanced Wellness Maintenance
+93,5.5,8.0,2.5,50,5,36,Balanced Wellness Maintenance
+94,6.5,7.5,2.0,40,5,28,Balanced Wellness Maintenance
+95,5.0,7.5,1.5,60,4,22,Balanced Wellness Maintenance
+96,6.0,8.0,2.5,45,5,30,Balanced Wellness Maintenance
+97,5.5,7.5,2.0,50,4,24,Balanced Wellness Maintenance
+98,6.5,8.0,1.5,40,5,33,Balanced Wellness Maintenance
+99,5.0,7.5,2.5,55,5,26,Balanced Wellness Maintenance
+100,6.0,7.5,2.0,45,4,29,Balanced Wellness Maintenance
