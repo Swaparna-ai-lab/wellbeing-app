@@ -119,21 +119,21 @@ with tab3:
             st.success("Cleared! Zero bytes saved. Take one slow breath.")
     with right:
         st.markdown("### 4-7-8 Exam Focus Breathing Guide")
-        st.info("1. Inhale through nose for 4 seconds\n\n2. Hold breath for 7 seconds\n\n3. Exhale slowly for 8 seconds\n\n4. Repeat 4 times.")
-if st.button("▶️ Start 1 Guided 4-7-8 Breathing Cycle"):
-            status = st.empty()
-            bar = st.progress(0)
-            phases = [
-                ("🌬️ Inhale slowly through nose...", 4),
-                ("⏸️ Hold your breath...", 7),
-                ("😮‍💨 Exhale slowly through mouth...", 8)
-            ]
-            for text, seconds in phases:
-                for s in range(1, seconds + 1):
-                    status.info(f"**{text}** ({s}/{seconds}s)")
-                    bar.progress(int((s / seconds) * 100))
-                    time.sleep(1)
-            status.success("✅ Cycle complete! Repeat up to 4 times for calm focus.")
+            st.info("1. Inhale through nose for 4 seconds\n\n2. Hold breath for 7 seconds\n\n3. Exhale slowly for 8 seconds\n\n4. Repeat 4 times.")
+         if st.button("▶️ Start 1 Guided 4-7-8 Breathing Cycle"):
+                    status = st.empty()
+                    bar = st.progress(0)
+                    phases = [
+                        ("🌬️ Inhale slowly through nose...", 4),
+                        ("⏸️ Hold your breath...", 7),
+                        ("😮‍💨 Exhale slowly through mouth...", 8)
+                    ]
+                    for text, seconds in phases:
+                        for s in range(1, seconds + 1):
+                            status.info(f"**{text}** ({s}/{seconds}s)")
+                            bar.progress(int((s / seconds) * 100))
+                            time.sleep(1)
+                        status.success("✅ Cycle complete! Repeat up to 4 times for calm focus.")
 with tab4:
     st.subheader("How to Reach Out & Verified Support Directories")
     c_left, c_right = st.columns(2, gap="large")
