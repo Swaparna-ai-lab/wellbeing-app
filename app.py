@@ -1,6 +1,7 @@
 
 
 import streamlit as st
+import time 
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -71,12 +72,17 @@ with tab1:
         ax.set_title("Global Feature Influence in Random Forest Classifier")
         plt.tight_layout()
         st.pyplot(fig)
+        st.markdown("#### 📊 Your Inputs vs. Healthy Baseline")
+        b1, b2, b3 = st.columns(3)
+        b1.metric("Sleep", f"{sleep_hrs} hrs", f"{sleep_hrs - 8.0:+.1f} hrs vs ideal")
+        b2.metric("Screen Time", f"{screen_hrs} hrs", f"{screen_hrs - 2.0:+.1f} hrs vs ideal", delta_color="inverse")
+        b3.metric("Activity", f"{phys_mins} mins", f"{phys_mins - 45:+d} mins vs ideal")
 with tab2:
     st.subheader("Model Evaluation, Confusion Matrix & Algorithmic Bias Simulator")
     c1, c2 = st.columns([1, 2])
     with c1:
         algo_choice = st.selectbox("Select Algorithm", ["Random Forest", "Decision Tree", "Logistic Regression"])
-        bias_mode = st.checkbox("Inject Dataset Bias (Remove 80% of Peer & Counselor examples)", value=False)
+        bias_mode = st.checkbox("Inject Dataset Bias (Remove 80% Peer data)", value=False)
     with c2:
         X_train, X_test, y_train, y_test = train_test_split(df[feature_cols], df["support_pathway"], test_size=0.25, random_state=42, stratify=df["support_pathway"])
         if bias_mode:
@@ -94,6 +100,11 @@ with tab2:
         ConfusionMatrixDisplay(confusion_matrix(y_test, y_pred, labels=clf.classes_), display_labels=["Balanced", "Exam", "Peer", "Sleep"]).plot(cmap="Blues", ax=ax_cm, colorbar=False)
         plt.tight_layout()
         st.pyplot(fig_cm)
+        with st.expander("🔍 Inspect Synthetic Training Data (Zero Real Student Data)"):
+            st.caption("Sample rows from the mathematically generated synthetic dataset:")
+            st.dataframe(df.head(10), use_container_width=True)
+            st.bar_chart(df["support_pathway"].value_counts())
+            
 
 with tab3:
     st.subheader("Zero-Storage Student Calm Sanctuary")
@@ -109,7 +120,20 @@ with tab3:
     with right:
         st.markdown("### 4-7-8 Exam Focus Breathing Guide")
         st.info("1. Inhale through nose for 4 seconds\n\n2. Hold breath for 7 seconds\n\n3. Exhale slowly for 8 seconds\n\n4. Repeat 4 times.")
-
+if st.button("▶️ Start 1 Guided 4-7-8 Breathing Cycle"):
+            status = st.empty()
+            bar = st.progress(0)
+            phases = [
+                ("🌬️ Inhale slowly through nose...", 4),
+                ("⏸️ Hold your breath...", 7),
+                ("😮‍💨 Exhale slowly through mouth...", 8)
+            ]
+            for text, seconds in phases:
+                for s in range(1, seconds + 1):
+                    status.info(f"**{text}** ({s}/{seconds}s)")
+                    bar.progress(int((s / seconds) * 100))
+                    time.sleep(1)
+            status.success("✅ Cycle complete! Repeat up to 4 times for calm focus.")
 with tab4:
     st.subheader("How to Reach Out & Verified Support Directories")
     c_left, c_right = st.columns(2, gap="large")
