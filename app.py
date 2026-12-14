@@ -14,13 +14,15 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 
 st.set_page_config(page_title="NEURO-PULSE | AI Wellbeing Observatory", page_icon="🧠", layout="wide")
 
-st.error(
-    "🚨 Immediate Support Always Available (24/7 Free & Confidential): "
-    "Tele-MANAS (Govt. of India): Call 14416 or 1800-891-4416 | "
-    "Kiran Helpline: 1800-599-0019 | "
-    "Global Directory: https://findahelpline.com — "
-    "Disclaimer: Educational CBSE Class XII AI Capstone prototype using synthetic data. Does NOT provide medical advice or diagnosis."
-)
+lang = st.radio("Language / ভাষা / भाषा", ["English", "বাংলা", "हिन्दी"], horizontal=True)
+
+banners = {
+    "English": "🚨 Immediate Support Always Available (24/7 Free & Confidential): Tele-MANAS (Govt. of India): Call 14416 or 1800-891-4416 | Kiran Helpline: 1800-599-0019 | Global Directory: https://findahelpline.com — Disclaimer: Educational CBSE Class XII AI Capstone prototype using synthetic data. Does NOT provide medical advice, clinical diagnosis, or personal risk assessment.",
+    "বাংলা": "🚨 তাৎক্ষণিক সহায়তা সর্বদা উপলব্ধ (২৪/৭ বিনামূল্যে এবং গোপনীয়): টেলি-মানস (ভারত সরকার): কল করুন 14416 অথবা 1800-891-4416 | কিরণ হেল্পলাইন: 1800-599-0019 — দাবিত্যাগ: এটি সিন্থেটিক ডেটা ব্যবহার করে তৈরি একটি শিক্ষামূলক প্রোটোটাইপ। এটি কোনো চিকিৎসা পরামর্শ বা ব্যক্তিগত ঝুঁকি মূল্যায়ন প্রদান করে না।",
+    "हिन्दी": "🚨 तत्काल सहायता हमेशा उपलब्ध (24/7 निःशुल्क और गोपनीय): टेली-मानस (भारत सरकार): कॉल करें 14416 या 1800-891-4416 | किरण हेल्पलाइन: 1800-599-0019 — अस्वीकरण: यह सिंथेटिक डेटा का उपयोग करने वाला एक शैक्षिक प्रोटोटाइप है। यह चिकित्सा सलाह या व्यक्तिगत जोखिम मूल्यांकन प्रदान नहीं करता है।"
+}
+
+st.error(banners[lang])
 
 st.title("🧠 NEURO-PULSE: Student Wellbeing & Explainable AI Observatory")
 st.caption("Aligned with UN SDG 3 (Good Health & Well-being) • Zero Personal Data Stored • Transparent Machine Learning")
