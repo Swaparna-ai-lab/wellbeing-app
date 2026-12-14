@@ -119,7 +119,7 @@ with tab3:
             st.success("Cleared! Zero bytes saved. Take one slow breath.")
     with right:
         st.markdown("### 4-7-8 Exam Focus Breathing Guide")
-            st.info("1. Inhale through nose for 4 seconds\n\n2. Hold breath for 7 seconds\n\n3. Exhale slowly for 8 seconds\n\n4. Repeat 4 times.")
+        st.info("1. Inhale through nose for 4 seconds\n\n2. Hold breath for 7 seconds\n\n3. Exhale slowly for 8 seconds\n\n4. Repeat 4 times.")
          if st.button("▶️ Start 1 Guided 4-7-8 Breathing Cycle"):
                     status = st.empty()
                     bar = st.progress(0)
